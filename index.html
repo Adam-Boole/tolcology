@@ -7,7 +7,7 @@
 <title>Толкология — философское направление о бытии и познании мира</title>
 <meta content="Толкология — философское направление, посвящённое исследованию бытия, познанию мира и поиску смысла существования всего сущего. Автор — Adam Boole." name="description"/>
 <meta content="light dark" name="color-scheme"/>
-<link href="/favicon-square.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="/favicon.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="https://tolcology.ru/" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="Толкология — философское направление" property="og:title"/>
@@ -19,14 +19,13 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://tolcology.ru/#site", "url": "https://tolcology.ru/", "name": "Толкология", "inLanguage": "ru", "description": "Толкология — философское направление, посвящённое исследованию бытия, познанию мира и поиску смысла существования всего сущего. Автор — Adam Boole.", "author": {"@id": "https://tolcology.ru/#author"}}, {"@type": "Person", "@id": "https://tolcology.ru/#author", "name": "Adam Boole", "alternateName": "Адам Буль", "url": "https://tolcology.ru/", "sameAs": ["https://www.youtube.com/@tolcology", "https://t.me/tolcology"], "description": "Автор толкологии"}]}</script>
 <style>
 :root{--bg:#f9f8f4;--ink:#2b323c;--line:#56606d;--hair:#dfe1e0}
-@media (prefers-color-scheme:dark){:root{--bg:#06070b;--ink:#dfe3e8;--line:#9aa4b2;--hair:#262a30}.thread img{filter:invert(1)}}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.75 Georgia,"Times New Roman",serif}
-header{text-align:center;padding:2.5rem 0 1rem;min-height:62vh;display:flex;flex-direction:column;justify-content:center}
-.thread{display:flex;align-items:center;width:100%}
-.thread::before,.thread::after{content:"";flex:1 1 auto;min-width:0;height:clamp(3px,.42vw,4px);background:var(--line)}
-.thread img{width:min(500px,92vw);max-width:100%;height:auto;display:block;flex:0 1 auto}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.75 Georgia,"Times New Roman",serif;overflow-x:hidden}
+header{text-align:center;padding:0 0 1rem;min-height:62vh;display:flex;flex-direction:column;justify-content:center}
+.thread{width:100%;overflow:hidden;line-height:0}
+.thread img{display:block;width:100%;height:clamp(180px,24vw,520px);max-width:none;object-fit:cover;object-position:center;}
+@media (min-width:3000px){.thread img{height:min(20vw,700px)}}
 h1{font-weight:400;font-size:clamp(2rem,9vw,3.8rem);letter-spacing:.08em;margin:1.5rem 1rem .25rem;line-height:1.15}
 .sub{color:var(--line);margin:0 1.5rem;font-size:1rem}
 nav{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;padding:1.2rem 1.5rem;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);font-size:.95rem}
@@ -46,7 +45,7 @@ footer{text-align:center;color:var(--line);font-size:.95rem;padding:0 1.5rem 3re
 </head>
 <body>
 <header>
-<div class="thread"><img alt="Логотип Толкологии: нить, свёрнутая в узел" width="500" height="310" src="/hero-line.png"/></div>
+<div class="thread"><img class="hero-line" alt="Логотип Толкологии: нить, свёрнутая в узел" width="1200" height="280" src="/hero-line.png"/></div>
 <h1>Толкология</h1>
 <p class="sub">Философское направление о бытии, познании мира и поиске смысла</p>
 </header>
